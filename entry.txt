@@ -1,0 +1,1 @@
+MATLAB charges you per toolbox for what Python does for free, then calls it an academic discount.
